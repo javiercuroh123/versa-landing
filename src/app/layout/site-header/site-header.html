@@ -1,0 +1,81 @@
+<header class="sticky top-0 z-50 border-b border-black/5 bg-white/92 backdrop-blur-md">
+  <div class="page-shell py-4">
+    <div class="grid grid-cols-[1fr_auto_1fr] items-center gap-4">
+      <nav class="hidden items-center gap-6 text-[13px] font-medium text-slate-500 lg:flex">
+        <a
+          routerLink="/home"
+          routerLinkActive="nav-link-active"
+          [routerLinkActiveOptions]="{ exact: true }"
+          class="soft-link nav-link"
+        >
+          Home
+        </a>
+        <a
+          routerLink="/about-us"
+          routerLinkActive="nav-link-active"
+          [routerLinkActiveOptions]="{ exact: true }"
+          class="soft-link nav-link"
+        >
+          About us
+        </a>
+        <a
+          routerLink="/what-we-do"
+          routerLinkActive="nav-link-active"
+          [routerLinkActiveOptions]="{ exact: true }"
+          class="soft-link nav-link"
+        >
+          What we do
+        </a>
+      </nav>
+
+      <a
+        routerLink="/home"
+        class="justify-self-center text-[14px] font-extrabold tracking-[0.30em] text-slate-900"
+      >
+        VERSA
+      </a>
+
+      <div class="hidden items-center justify-end gap-6 text-[13px] font-medium text-slate-500 lg:flex">
+        <a
+          routerLink="/industries"
+          routerLinkActive="nav-link-active"
+          [routerLinkActiveOptions]="{ exact: true }"
+          class="soft-link nav-link"
+        >
+          Industries
+        </a>
+        <a
+          routerLink="/services"
+          routerLinkActive="nav-link-active"
+          [routerLinkActiveOptions]="{ exact: true }"
+          class="soft-link nav-link"
+        >
+          Services
+        </a>
+        <a
+          mat-flat-button
+          href="#contact"
+          class="!rounded-full !bg-transparent !px-0 !py-0 !text-[13px] !font-medium !text-slate-500 !shadow-none"
+        >
+          Contact us
+        </a>
+      </div>
+
+      <div class="col-span-3 flex items-center justify-between lg:hidden">
+        <a
+          routerLink="/home"
+          class="text-sm font-medium text-slate-500"
+        >
+          Menu
+        </a>
+        <a
+          mat-flat-button
+          href="#contact"
+          class="!rounded-full !bg-[#0b3b88] !px-4 !py-2 !text-white"
+        >
+          Contact
+        </a>
+      </div>
+    </div>
+  </div>
+</header>

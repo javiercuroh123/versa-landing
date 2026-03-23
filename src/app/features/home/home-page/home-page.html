@@ -1,0 +1,77 @@
+<section class="page-shell pt-6 pb-6 md:pt-7 md:pb-7">
+  <div class="surface-card px-7 py-7 md:px-10 md:py-10">
+    <div class="grid items-center gap-10 lg:grid-cols-[0.97fr_1.03fr]">
+      <div class="max-w-[470px]">
+        <div class="mb-5 inline-flex items-center gap-2 rounded-full border border-slate-200 px-3 py-1 text-[12px] font-medium text-slate-500">
+          <mat-icon fontSet="material-symbols-rounded" class="icon-chip">public</mat-icon>
+          A global customer rating
+        </div>
+
+        <h1 class="hero-title max-w-[420px] text-slate-950">
+          Engineering for Sustainable Future
+        </h1>
+
+        <p class="mt-5 max-w-[390px] text-[15px] leading-7 text-slate-500">
+          Discover how our innovative EPC solutions are transforming industries
+          and creating a more sustainable world.
+        </p>
+
+        <div class="mt-7">
+          <a
+            mat-flat-button
+            routerLink="/services"
+            class="!rounded-full !bg-[#0b3b88] !px-6 !py-3 !text-white"
+          >
+            Get started
+          </a>
+        </div>
+
+        <div class="mt-8 flex flex-wrap gap-3">
+          @for (badge of badges; track badge) {
+            <span class="small-pill">
+              <mat-icon fontSet="material-symbols-rounded" class="icon-chip">check_circle</mat-icon>
+              {{ badge }}
+            </span>
+          }
+        </div>
+      </div>
+
+      <div class="relative">
+        <div class="overflow-hidden rounded-[12px] bg-slate-200">
+          <img
+            src="/images/hero-worker.avif"
+            alt="Engineer at industrial facility"
+            class="hero-image aspect-[1.12/1]"
+          />
+        </div>
+
+        <div class="float-card absolute bottom-4 left-4 w-[180px] p-4 md:bottom-6 md:left-6">
+          <div class="text-[11px] font-semibold uppercase tracking-[0.18em] text-slate-400">
+            Production
+          </div>
+          <div class="mt-2 text-[34px] font-extrabold leading-none text-slate-900">
+            273,980
+          </div>
+
+          <div class="mt-3 flex h-16 items-end gap-1">
+            <span class="w-3 rounded-t bg-blue-300" style="height: 38%"></span>
+            <span class="w-3 rounded-t bg-blue-400" style="height: 52%"></span>
+            <span class="w-3 rounded-t bg-blue-500" style="height: 70%"></span>
+            <span class="w-3 rounded-t bg-blue-600" style="height: 88%"></span>
+            <span class="w-3 rounded-t bg-blue-500" style="height: 62%"></span>
+            <span class="w-3 rounded-t bg-blue-700" style="height: 80%"></span>
+          </div>
+        </div>
+
+        <div class="float-card absolute bottom-5 right-4 flex h-[120px] w-[120px] items-center justify-center rounded-full md:bottom-7 md:right-6">
+          <div class="flex h-[86px] w-[86px] items-center justify-center rounded-full border-[8px] border-[#2f7bff] text-center">
+            <div>
+              <div class="text-2xl font-extrabold leading-none text-slate-900">86%</div>
+              <div class="mt-1 text-[10px] text-slate-400">Efficiency</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

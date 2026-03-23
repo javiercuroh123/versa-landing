@@ -1,0 +1,58 @@
+<section class="page-shell py-6">
+  <div class="px-1">
+    <div class="section-kicker text-slate-400">Services</div>
+    <h2 class="section-title-md mt-3 max-w-[820px] text-slate-950">
+      We provide end-to-end EPC services that ensure the success of your projects
+    </h2>
+  </div>
+
+  <div class="mt-8 surface-card px-5 py-5 md:px-7 md:py-6">
+    <mat-tab-group class="epc-tabs" animationDuration="0ms">
+      @for (item of serviceTabs; track item.tab) {
+        <mat-tab>
+          <ng-template mat-tab-label>
+            <mat-icon fontSet="material-symbols-rounded" class="tab-icon">{{ item.icon }}</mat-icon>
+            <span>{{ item.tab }}</span>
+          </ng-template>
+
+          <div class="grid items-center gap-8 lg:grid-cols-[0.92fr_1.08fr]">
+            <div class="overflow-hidden rounded-[18px] bg-slate-200">
+              <img
+                [src]="item.image"
+                [alt]="item.title"
+                class="service-image aspect-[1.06/0.88]"
+              />
+            </div>
+
+            <div class="max-w-[520px]">
+              <h3 class="text-[34px] font-extrabold leading-tight text-slate-950">
+                {{ item.title }}
+              </h3>
+
+              <p class="mt-4 text-[15px] leading-7 text-slate-500">
+                {{ item.text }}
+              </p>
+
+              <div class="mt-6 space-y-3">
+                @for (bullet of item.bullets; track bullet) {
+                  <div class="flex items-center gap-3 text-sm text-slate-700">
+                    <mat-icon fontSet="material-symbols-rounded" class="icon-chip !text-[#10b981]">check_circle</mat-icon>
+                    <span>{{ bullet }}</span>
+                  </div>
+                }
+              </div>
+
+              <a
+                routerLink="/what-we-do"
+                class="mt-6 inline-flex items-center gap-1 text-sm font-semibold text-[#0b3b88]"
+              >
+                Read more
+                <mat-icon fontSet="material-symbols-rounded" class="!text-[18px]">arrow_forward</mat-icon>
+              </a>
+            </div>
+          </div>
+        </mat-tab>
+      }
+    </mat-tab-group>
+  </div>
+</section>

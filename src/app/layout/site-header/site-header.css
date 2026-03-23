@@ -1,0 +1,15 @@
+:host {
+  display: block;
+}
+
+.nav-link {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  min-height: 22px;
+}
+
+.nav-link-active {
+  color: #0b3b88;
+  font-weight: 700;
+}

@@ -1,3 +1,226 @@
-/* You can add global styles to this file, and also import other style files */
+@import "tailwindcss";
 
-@import 'tailwindcss';
+:root {
+  --bg-page: #eef3f8;
+  --bg-white: #ffffff;
+  --text-main: #0f172a;
+  --text-soft: #6b7280;
+  --line-soft: #e5edf6;
+  --blue-main: #0b3b88;
+  --blue-deep: #082b67;
+  --blue-bright: #2f7bff;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--bg-page);
+  color: var(--text-main);
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  text-decoration: none;
+}
+
+.page-shell {
+  width: min(1160px, calc(100% - 28px));
+  margin-inline: auto;
+}
+
+.surface-card {
+  background: #fff;
+  border-radius: 28px;
+  box-shadow: 0 18px 45px rgba(15, 23, 42, 0.08);
+}
+
+.deep-blue-surface {
+  color: white;
+  background:
+    radial-gradient(circle at top left, rgba(56, 128, 255, 0.18), transparent 25%),
+    linear-gradient(135deg, #0b3b88 0%, #082f70 38%, #061f4b 100%);
+  border-radius: 28px;
+}
+
+.white-card {
+  background: #fff;
+  border: 1px solid #e6edf7;
+  border-radius: 22px;
+  box-shadow: 0 12px 26px rgba(15, 23, 42, 0.05);
+}
+
+.float-card {
+  background: rgba(255, 255, 255, 0.97);
+  border-radius: 22px;
+  box-shadow: 0 16px 40px rgba(15, 23, 42, 0.16);
+}
+
+.muted {
+  color: var(--text-soft);
+}
+
+.section-kicker {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.section-title {
+  font-size: clamp(2rem, 4vw, 3.25rem);
+  line-height: 1.08;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+
+.section-title-md {
+  font-size: clamp(1.9rem, 3vw, 2.6rem);
+  line-height: 1.12;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+
+.hero-title {
+  font-size: clamp(2.5rem, 5vw, 4.2rem);
+  line-height: 1.02;
+  font-weight: 800;
+  letter-spacing: -0.05em;
+}
+
+.small-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.58rem 0.95rem;
+  border-radius: 999px;
+  border: 1px solid #dce6f3;
+  background: #fbfdff;
+  color: #44546a;
+  font-size: 0.92rem;
+}
+
+.small-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  background: #19c37d;
+}
+
+.soft-link {
+  color: #64748b;
+  transition: 0.2s ease;
+}
+
+.soft-link:hover {
+  color: #0b3b88;
+}
+
+.project-image,
+.resource-image,
+.service-image,
+.about-image,
+.hero-image,
+.cta-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.epc-tabs .mdc-tab {
+  min-width: auto !important;
+  padding-inline: 4px !important;
+}
+
+.epc-tabs .mdc-tab__content {
+  border: 1px solid #e6edf7;
+  border-radius: 999px;
+  padding: 0.15rem 0.8rem;
+  min-height: 38px;
+}
+
+.epc-tabs .mdc-tab--active .mdc-tab__content {
+  background: #eef4ff;
+  border-color: #d8e5ff;
+}
+
+.epc-tabs .mdc-tab-indicator {
+  display: none !important;
+}
+
+.epc-tabs .mat-mdc-tab-header {
+  border-bottom: 0 !important;
+}
+
+.epc-tabs .mat-mdc-tab-body-content {
+  overflow: hidden !important;
+  padding-top: 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .page-shell {
+    width: min(100% - 18px, 1160px);
+  }
+}
+
+.material-symbols-rounded {
+  font-variation-settings:
+    "FILL" 0,
+    "wght" 500,
+    "GRAD" 0,
+    "opsz" 24;
+}
+
+.icon-chip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  height: 18px;
+  font-size: 18px;
+  line-height: 1;
+}
+
+.industry-icon-box {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  background: #2f7bff;
+  color: #fff;
+}
+
+.industry-icon-box .material-symbols-rounded {
+  font-size: 18px;
+}
+
+.tab-icon {
+  margin-right: 0.45rem;
+  font-size: 18px;
+  vertical-align: middle;
+}
+
+.contact-icon {
+  font-size: 18px;
+  color: #64748b;
+  vertical-align: middle;
+}
+
+.nav-arrow-icon {
+  font-size: 18px;
+  color: #64748b;
+}

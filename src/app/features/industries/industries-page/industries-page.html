@@ -1,0 +1,27 @@
+<section class="page-shell py-6">
+  <div class="deep-blue-surface px-7 py-10 md:px-10 md:py-12">
+    <div class="grid gap-10 lg:grid-cols-[0.78fr_1.22fr]">
+      <div>
+        <div class="section-kicker text-blue-100/70">Industries</div>
+        <h2 class="mt-4 max-w-[300px] text-[26px] font-extrabold leading-[1.18] text-white md:text-[42px]">
+          Discover the industries we serve
+        </h2>
+      </div>
+
+      <div class="grid gap-4 md:grid-cols-2">
+        @for (industry of industries; track industry.title) {
+          <article class="rounded-[18px] bg-white/6 p-5">
+            <div class="industry-icon-box">
+              <mat-icon fontSet="material-symbols-rounded">{{ industry.icon }}</mat-icon>
+            </div>
+
+            <h3 class="mt-4 text-xl font-bold text-white">{{ industry.title }}</h3>
+            <p class="mt-3 max-w-[260px] text-sm leading-6 text-blue-50/78">
+              {{ industry.text }}
+            </p>
+          </article>
+        }
+      </div>
+    </div>
+  </div>
+</section>
